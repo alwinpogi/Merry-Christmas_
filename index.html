@@ -6,26 +6,28 @@
 <style>
 body{margin:0;min-height:100vh;background:#0b2a4a;color:white;display:flex;flex-direction:column;justify-content:center;align-items:center;font-family:Arial;text-align:center;overflow:hidden;padding:20px}
 h1{font-size:42px;color:#ffd700;margin:10px}
-.snow{position:absolute;top:-10px;color:white;animation:fall linear infinite}
+.snow{position:absolute;top:-10px;color:white;animation:fall linear infinite;pointer-events:none}
 @keyframes fall{to{transform:translateY(110vh)}}
 button{padding:12px 20px;font-size:18px;border:0;border-radius:20px;background:red;color:white}
 img{width:250px;max-width:80vw;border-radius:20px;border:4px solid white;margin:15px}
+#popup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);justify-content:center;align-items:center;z-index:10;padding:20px}
+.box{background:white;color:#0b2a4a;padding:25px;border-radius:20px;font-size:20px;font-weight:bold;max-width:320px}
+.box button{margin-top:15px}
 </style>
 </head>
 <body>
-<h1>🎄Merry Christmas!🎁🎂</h1>
-<p>From: Alwin Soriano</p>
+<h1>🎄 Merry Christmas! 🎁🎂</h1>
+<p>From: Alwin pogi</p>
 <img src="pic.jpg">
 <button onclick="document.getElementById('popup').style.display='flex'">Pindutin mo</button>
 
 <div id="popup">
   <div class="box">
-    Sabi nila magbigayan ngayong Pasko. Regalo ko ngayon, pwede naman GCash 🤑🤣
+    Sabi nila magbigayan ngayong Pasko. Regalo ko ngay?, pwede naman GCash 🤑🤣
     <br>
-    <button onclick="document.getElementById('popup').style.display='none'">😊</button>
+    <button onclick="document.getElementById('popup').style.display='none'">Sige</button>
   </div>
 </div>
-
 
 <script>
 for(let i=0;i<50;i++){
